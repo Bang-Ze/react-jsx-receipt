@@ -1,0 +1,177 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap");
+
+:root {
+  font-family: "DM Sans", sans-serif;
+  color: #29271f;
+  background: #f2eee5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.page {
+  display: grid;
+  min-height: 100vh;
+  padding: 32px 16px;
+  place-items: center;
+  background:
+    radial-gradient(ellipse at 15% 15%, #fff8e9 0, transparent 35%),
+    #f2eee5;
+}
+
+.receipt {
+  width: min(100%, 420px);
+  padding: 38px 34px 30px;
+  background: #fffdf8;
+  box-shadow: 0 18px 55px #3e35201a;
+}
+
+.receipt-header {
+  padding-bottom: 26px;
+  text-align: center;
+  border-bottom: 1px dashed #d8d1c2;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #9a6a3a;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.receipt-header h1 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: 34px;
+  font-weight: 500;
+  letter-spacing: -0.04em;
+}
+
+.receipt-header > p:last-child {
+  margin: 8px 0 0;
+  color: #817b6e;
+  font-size: 13px;
+}
+
+.receipt-meta,
+.items-heading,
+.item,
+.total-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.receipt-meta {
+  padding: 20px 0;
+  color: #817b6e;
+  font-family: "DM Mono", monospace;
+  font-size: 11px;
+}
+
+.receipt-meta span,
+.items-heading {
+  letter-spacing: 0.1em;
+}
+
+.items-heading {
+  padding-bottom: 10px;
+  color: #a49c8d;
+  font-family: "DM Mono", monospace;
+  font-size: 10px;
+  border-bottom: 1px solid #eee9df;
+}
+
+.item-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.item {
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid #f1ede5;
+}
+
+.item-name,
+.item-quantity {
+  display: block;
+}
+
+.item-name {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.item-quantity {
+  margin-top: 4px;
+  color: #928b7e;
+  font-family: "DM Mono", monospace;
+  font-size: 11px;
+}
+
+.item-price {
+  font-family: "DM Mono", monospace;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.totals {
+  display: grid;
+  gap: 11px;
+  padding: 19px 0;
+}
+
+.total-row {
+  color: #726c60;
+  font-size: 13px;
+}
+
+.total-row span:last-child {
+  font-family: "DM Mono", monospace;
+}
+
+.grand-total {
+  margin-top: 4px;
+  padding-top: 14px;
+  color: #29271f;
+  font-size: 17px;
+  font-weight: 700;
+  border-top: 1px dashed #d8d1c2;
+}
+
+.receipt-footer {
+  padding-top: 20px;
+  text-align: center;
+  border-top: 1px dashed #d8d1c2;
+}
+
+.receipt-footer p {
+  margin: 0 0 5px;
+  font-family: Georgia, serif;
+  font-size: 17px;
+  font-style: italic;
+}
+
+.receipt-footer span {
+  color: #928b7e;
+  font-size: 11px;
+}
+
+@media (max-width: 420px) {
+  .receipt {
+    padding: 30px 24px 26px;
+  }
+}
